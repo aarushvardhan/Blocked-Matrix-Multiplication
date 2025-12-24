@@ -1,6 +1,6 @@
 # Blocked Matrix Multiplication with Parallelization
  
-**University Project - Semester 3
+University Project - Semester 3
 
 This project implements cache-friendly blocked matrix multiplication with parallel processing to demonstrate hardware-aware algorithm optimization techniques.
 
